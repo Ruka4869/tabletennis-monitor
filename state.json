@@ -111,7 +111,7 @@
     ]
   },
   "https://tapinpon.wixsite.com/taihakutt": {
-    "hash": "913b74511b4e7ad2c66eb8785be73ca3",
+    "hash": "4968072e81f5028b60f481ee98a46be9",
     "items": [
       "BODY::◆大会案内・申込書について",
       "BODY::『仙台市太白区卓球協会が運営する大会における選手等に係る",
@@ -127,24 +127,26 @@
       "BODY::第28回太白区親善卓球大会_大会結果.pdf",
       "BODY::第28回太白区親善卓球大会（2026年5月17日：秋保体育館）",
       "BODY::第2回バタフライチームカップ卓球大会案内.pdf",
+      "BODY::第30回太白区学区対抗卓球大会案内.pdf",
       "BODY::第１８回仙台市太白区ジュニア卓球大会の大会結果を掲載致しました。",
       "BODY::第１８回太白区ジュニア卓球大会",
       "BODY::第２回バタフライチームカップ卓球大会　泉",
       "BODY::第２回仙台市太白区バタフライチームカップ卓球大会の大会案内を掲載致しました。",
       "BODY::第２３回仙台市太白区ラージボール卓球大会の大会結果を掲載致しました。",
       "BODY::第２３回太白区ラージボール卓球大会",
-      "BODY::第２７回仙台市太白区個人ダブルス卓球選手権大会の大会結果を掲載致しました。",
       "BODY::第２７回太白区個人ダブルス選手権大会",
       "BODY::第２８回太白区親善卓球大会",
+      "BODY::第３０回仙台市太白区学区対抗卓球大会の大会案内を掲載致しました。",
       "BODY::第３０回太白区学区対抗卓球大会",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_17b92fa93071493587cff4eebec2e7ec.pdf",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_2cb001c070084417a9a7b301e0980a37.pdf",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_33297582ce094be794863f0f6ed2f55c.pdf",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_405ef6d18973475ab93c2c81fa12b1df.pdf",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_4e605669ce364b73bc3544a5e47a2163.pdf",
-      "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_907f800b62484204be0cc1dd61b6da31.xlsx?dn=%E3%83%90%E3%82%BF%E3%83%95%E3%83%A9%E3%82%A4%E3%83%81%E3%83%BC%E3%83%A0%E3%82%AB%E3%83%83%E3%83%97%E7%94%B3%E8%BE%BC%E6%9B%B8.xlsx",
-      "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_9950e24562c649dd99fa0edda0634625.pdf",
       "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_99ce9f72aa894881a6fb17d57d8f36b7.pdf",
+      "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_b90cb06fdfd24d13a2646eeffc5d8816.pdf",
+      "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_bda53902c4574421819ee358da2675c2.pdf",
+      "FILE::https://cbd51a4a-ab65-424d-b96f-7d5e880c28c0.filesusr.com/ugd/d23051_f7190ae13c5e47a5a43ee6575284a792.xlsx?dn=%E5%AD%A6%E5%8C%BA%E5%AF%BE%E6%8A%97%E7%94%B3%E8%BE%BC%E6%9B%B8.xlsx",
       "TEXT::お知らせ",
       "TEXT::協会案内",
       "TEXT::大会日程",
@@ -153,7 +155,8 @@
       "TEXT::第23回太白区ラージボール卓球大会_大会結果.pdf",
       "TEXT::第27回太白区個人ダブルス選手権大会_大会結果.pdf",
       "TEXT::第28回太白区親善卓球大会_大会結果.pdf",
-      "TEXT::第2回バタフライチームカップ卓球大会案内.pdf"
+      "TEXT::第2回バタフライチームカップ卓球大会案内.pdf",
+      "TEXT::第30回太白区学区対抗卓球大会案内.pdf"
     ]
   },
   "https://tsuneminagasawa.wixsite.com/my-site": {
@@ -254,15 +257,11 @@
     ]
   },
   "https://sayaiwagogo.wixsite.com/my-site/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89": {
-    "hash": "ae584a2f337ef72ff02505edb4c0b6dd",
+    "hash": "5aaca76438f1a34ca210823f978ab310",
     "items": [
-      "BODY::第25回　青葉区中学生卓球大会",
       "BODY::青葉区卓球大会の案内",
       "FILE::https://daf2fa27-3c11-4438-894f-015eb8f65b00.filesusr.com/ugd/b9b592_7823ddba86af41038e332be2e918179c.xlsx?dn=%E7%94%B3%E8%BE%BC%E7%94%A8%E7%B4%99.xlsx",
-      "FILE::https://daf2fa27-3c11-4438-894f-015eb8f65b00.filesusr.com/ugd/b9b592_859f4110d2a742549aafb8b43ece161a.xlsx?dn=%E7%94%B3%E8%BE%BC%E7%94%A8%E7%B4%99.xlsx",
-      "FILE::https://daf2fa27-3c11-4438-894f-015eb8f65b00.filesusr.com/ugd/b9b592_9d9535380ae14776aab6a12446d9680f.pdf",
-      "TEXT::大会結果",
-      "TEXT::大会要項"
+      "TEXT::大会結果"
     ]
   },
   "https://miyagino-tta.jimdofree.com/": {
